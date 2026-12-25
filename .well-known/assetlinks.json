@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.akasukikeren.hospital",
+    "sha256_cert_fingerprints": ["2E:DB:A2:34:26:E5:86:76:B5:E3:AF:AD:14:89:23:63:BC:E9:76:82:19:37:57:6F:9C:B7:F9:A1:29:07:A9:E1"]
+  }
+}]
